@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A05 · Microvideo con pausas de comprensión: voleibol</title>
+<meta name="description" content="Microvideo interactivo con tres pausas de comprensión sobre toque de dedos, antebrazos y saque en voleibol.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%90%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css"></head><body>
+<nav><div><b>🏐 Voleibol A05</b><a href="#video">Video</a><a href="#fundamentos">Fundamentos</a><a href="#fuentes">Fuentes</a><a href="#prompt">Prompt</a><a href="#pruebas">Pruebas</a><a href="#reflexion">Reflexión</a></div></nav>
+<main class="wrap">
+<header class="hero"><span class="tag">Actividad A05</span>
+<h1>Voleibol en 30 segundos: dedos, antebrazos y saque</h1>
+<p class="lead">Microvideo interactivo con tres pausas de comprensión. Mira cada fundamento, responde la pregunta y continúa.</p></header>
+
+<section id="video"><div class="stage">
+<canvas id="cv" aria-label="Animación de voleibol con tres fundamentos técnicos"></canvas>
+<div class="ov" id="poster"><div class="box"><div class="kick">Microvideo interactivo</div><h3>Tres fundamentos, tres preguntas</h3><button class="p big" id="start">▶ Iniciar</button></div></div>
+<div class="ov" id="panel" hidden><div class="box"><div class="kick" id="qn"></div><h3 id="qt"></h3><div id="qo"></div><p id="qf"></p><button class="p" id="nx" hidden>Continuar ▶</button></div></div>
+<div class="ov" id="end" hidden><div class="box"><div class="kick">Fin del microvideo</div><h3>Puntaje: <span id="sc">0</span> / 3</h3><p id="endmsg"></p><button class="p" id="again">↺ Ver de nuevo</button></div></div>
+</div>
+<div class="bar"><i id="fill"></i><s style="left:33.33%"></s><s style="left:66.66%"></s></div>
+<div class="ctrl"><button id="pp">▶ Reproducir</button><button id="rs">↺ Reiniciar</button><span style="color:var(--mu)">Capítulos:</span>
+<button class="ch" data-i="0">1 · Dedos</button><button class="ch" data-i="1">2 · Antebrazos</button><button class="ch" data-i="2">3 · Saque</button></div>
+<noscript><p>Activa JavaScript para ver el microvideo.</p></noscript></section>
+
+<section id="fundamentos"><h2>Fundamentos</h2><div class="grid">
+<div class="card"><h3>🙌 Toque de dedos</h3><p>Se usa en balones altos, por encima de la cabeza, sobre todo para colocar.</p><ul><li>Manos sobre la frente, en triángulo.</li><li>Extensión de brazos y piernas al contacto.</li></ul></div>
+<div class="card"><h3>💪 Toque de antebrazos</h3><p>Se usa en balones bajos o fuertes, a la altura de la cintura: recepción y defensa.</p><ul><li>Brazos extendidos y juntos.</li><li>Los antebrazos forman una plataforma.</li></ul></div>
+<div class="card"><h3>🎯 Saque</h3><p>Inicia cada punto. Se golpea el balón con una mano desde detrás de la línea de fondo.</p><ul><li>El balón debe pasar sobre la red.</li><li>Lanzamiento estable antes del golpe.</li></ul></div></div></section>
+
+<section id="fuentes"><h2>Fuentes verificadas</h2><div class="card"><ol>
+<li>Federación Internacional de Voleibol (FIVB). <i>Reglas Oficiales de Voleibol 2017-2020</i> (versión en español). <a href="https://www.casi.com.ar/sites/default/files/Reglamento%20Voley.pdf" target="_blank" rel="noopener">casi.com.ar</a>. Consultado el 2 de diciembre de 2026.</li>
+<li>Junta de Andalucía, CEIP Ibros. <i>Ficha Voleibol</i>. <a href="https://blogsaverroes.juntadeandalucia.es/ceipibros/files/2023/01/Ficha-Voleibol.pdf" target="_blank" rel="noopener">blogsaverroes.juntadeandalucia.es</a>. Consultado el 2 de diciembre de 2026.</li></ol></div></section>
+
+<section id="prompt"><h2>Prompt utilizado</h2><div class="card"><p>“Crea un microvideo educativo de 30 segundos sobre voleibol con tres pausas de comprensión (toque de dedos, toque de antebrazos y saque). En cada pausa, una pregunta de opción múltiple con retroalimentación inmediata. Debe ser un sitio web navegable, con personajes animados, que funcione en el navegador y pueda desplegarse en Railway.”</p></div></section>
+
+<section id="pruebas"><h2>Evidencia de prueba</h2><div class="card scroll"><table>
+<tr><th>#</th><th>Caso</th><th>Resultado esperado</th></tr>
+<tr><td>1</td><td>Pulsar “Iniciar”</td><td>El video arranca con el capítulo 1.</td></tr>
+<tr><td>2</td><td>Pausa 1 (dedos), respuesta correcta</td><td>Opción en verde, explicación y botón “Continuar”.</td></tr>
+<tr><td>3</td><td>Pausa 2 (antebrazos), respuesta incorrecta</td><td>Opción elegida en rojo y correcta en verde.</td></tr>
+<tr><td>4</td><td>Pausa 3 (saque) y pantalla final</td><td>Se muestra el puntaje de 0 a 3.</td></tr>
+<tr><td>5</td><td>Botones de capítulos y “Reiniciar”</td><td>El video salta al capítulo o vuelve al inicio.</td></tr>
+<tr><td>6</td><td>Abrir en celular</td><td>El video se ajusta al ancho y las preguntas se leen bien.</td></tr></table></div></section>
+
+<section id="reflexion"><h2>Reflexión breve</h2><div class="card"><p>Las pausas obligan a procesar cada gesto técnico antes de pasar al siguiente, en lugar de ver el video de forma pasiva. La retroalimentación inmediata permite corregir una idea equivocada justo cuando aparece. Como mejora futura, el video podría incorporar tomas reales de jugadores y más preguntas por fundamento.</p></div></section>
+</main><footer>Actividad A05 · Microvideo con pausas de comprensión: voleibol</footer>
+<script src="app.js"></script></body></html>
